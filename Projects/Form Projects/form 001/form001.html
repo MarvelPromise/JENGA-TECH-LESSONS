@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Form</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <div id="feedback">
+        <h6>This is my practice form; this is the first form n basic <br>
+        <br>this form is to get feedback from customers of a food business named "Treats by M". </h6>
+
+        <form action="" method="post">
+            <label for="Name">Full Name:</label>
+            <input type="text" name="Name" id="Name" placeholder="Please enter your name..." required><br><br>
+            <label for="email">Email Address:</label>
+            <input type="email" name="email" id="email" placeholder="Add your email" required><br><br>
+
+            <label for="query">Which treat did you purchase?</label><br>
+            <select name="" id="snack-query-catg" >
+                <option value="null">Select a Snack </option>
+                <option value="chin chin">Chin Chin</option>
+                <option value="plantain chips">Plantain Chips</option>
+                <option value="potato chips">Potato chips</option>
+                <option value="doughnuts">Doughnuts</option>
+                <option value="popcorn">Popcorn</option>
+            </select>
+            <br><br>
+            <h2>Rate your experience with us:</h2>
+            <i class="bi bi-star"></i>
+            <i class="bi bi-star"></i>
+            <i class="bi bi-star"></i>
+            <i class="bi bi-star"></i>
+            <i class="bi bi-star"></i>
+
+            <h2>Your Feedback </h2>
+            <textarea name="feedback-iput" id="fdbck" cols="30" rows="10" placeholder="tell us what you enjoyed or how we can improve..."></textarea>
+
+            <h3>How did you hear about Treats by M?</h3W>
+
+            <div id="pathways">
+                <input type="radio" name="ig" id="ig-path">
+                <label for="ig-path">Instagram</label>
+                <input type="radio" name="fb" id="fb-path">
+                <label for="fb-path">Facebook</label>
+                <input type="radio" name="whatsapp" id="whatsapp-path">
+                <label for="whatsapp-path">WhatsApp</label>
+                <input type="radio" name="friend-path" id="friend-path">
+                <label for="friend-path">Friend </label>
+                <input type="radio" name="other" id="other-path">
+                <label for="other-paths">Other </label>
+            </div>
+            <!-- <input type="radio" name="" id="rating">
+            <input type="radio" name="" id="rating">
+            <input type="radio" name="" id="rating">
+            <input type="radio" name="" id="rating">
+            <input type="radio" name="" id="rating"> -->
+            <button type="submit">Submit Feedback </button>
+        
+        </form>
+    </div>
+    <div id=""></div>
+    <div id=""></div>
+</body>
+</html>
