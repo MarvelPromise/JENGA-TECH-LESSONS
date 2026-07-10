@@ -4,20 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Basic Form</title>
+    <link rel="stylesheet" href="form001.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 </head>
 <body>
+    <h5>This is my practice form; this is the first form n is basic.
+    <br>this form gets feedback from customers of a food business named "Treats by M". </h5>
     <div id="feedback">
-        <h6>This is my practice form; this is the first form n basic <br>
-        <br>this form is to get feedback from customers of a food business named "Treats by M". </h6>
 
-        <form action="" method="post">
-            <label for="Name">Full Name:</label>
-            <input type="text" name="Name" id="Name" placeholder="Please enter your name..." required><br><br>
+        <form action="" method="post" id="form">
+            <label for="Name">Username:</label>
+            <input type="text" name="Name" id="Name" placeholder="Please enter your name..." required>
             <label for="email">Email Address:</label>
-            <input type="email" name="email" id="email" placeholder="Add your email" required><br><br>
+            <input type="email" name="email" id="email" placeholder="Add your email" require>
 
-            <label for="query">Which treat did you purchase?</label><br>
+            <label for="snack-query-catg">Which treat did you purchase ?</label>
             <select name="" id="snack-query-catg" >
                 <option value="null">Select a Snack </option>
                 <option value="chin chin">Chin Chin</option>
@@ -25,42 +26,66 @@
                 <option value="potato chips">Potato chips</option>
                 <option value="doughnuts">Doughnuts</option>
                 <option value="popcorn">Popcorn</option>
+                <option value="mixed">More than a type</option>
             </select>
-            <br><br>
-            <h2>Rate your experience with us:</h2>
-            <i class="bi bi-star"></i>
-            <i class="bi bi-star"></i>
-            <i class="bi bi-star"></i>
-            <i class="bi bi-star"></i>
-            <i class="bi bi-star"></i>
-
-            <h2>Your Feedback </h2>
-            <textarea name="feedback-iput" id="fdbck" cols="30" rows="10" placeholder="tell us what you enjoyed or how we can improve..."></textarea>
-
-            <h3>How did you hear about Treats by M?</h3W>
-
-            <div id="pathways">
-                <input type="radio" name="ig" id="ig-path">
-                <label for="ig-path">Instagram</label>
-                <input type="radio" name="fb" id="fb-path">
-                <label for="fb-path">Facebook</label>
-                <input type="radio" name="whatsapp" id="whatsapp-path">
-                <label for="whatsapp-path">WhatsApp</label>
-                <input type="radio" name="friend-path" id="friend-path">
-                <label for="friend-path">Friend </label>
-                <input type="radio" name="other" id="other-path">
-                <label for="other-paths">Other </label>
+        
+            <div id="userExperienceCheck">
+                <h2>Rate your experience with us:</h2>
+                <input type="hidden" name="user-rating" id="ratingInput" value="0">
+                <i class="bi bi-star" data-index="1"></i>
+                <i class="bi bi-star" data-index="2"></i>
+                <i class="bi bi-star" data-index="3"></i>
+                <i class="bi bi-star" data-index="4"></i>
+                <i class="bi bi-star" data-index="5"></i>
             </div>
-            <!-- <input type="radio" name="" id="rating">
-            <input type="radio" name="" id="rating">
-            <input type="radio" name="" id="rating">
-            <input type="radio" name="" id="rating">
-            <input type="radio" name="" id="rating"> -->
-            <button type="submit">Submit Feedback </button>
+           
+            <div class="feedback">
+                <h2>Your Feedback </h2>
+                <textarea name="feedback-iput" id="fdbck" cols="100" rows="10" placholder=
+                "Tell us what you enjoyed or how we can improve..."></textarea>
+            </div>
+            
+
+            <div class="pathways">
+                <h3>How did you hear about Treats by M ?</h3>
+                <div class="paths">
+                    <input type="radio" name="path" value="instagram" id="ig-path" >
+                    <label for="ig-path">Instagram</label>
+                </div>
+                <div class="paths">
+                    <input type="radio" name="path" value="facebook" id="fb-path">
+                    <label for="fb-path">Facebook</label>
+                </div>
+                <div class="paths">  
+                    <input type="radio" name="path" value="WhatsApp" id="whatsapp-path" >
+                    <label for="whatsapp-path">WhatsApp</label>
+                </div>
+                <div class="paths">
+                    <input type="radio" name="path" value="friend" id="friend-path">
+                    <label for="friend-path">Friend </label>
+                </div>
+                <div class="paths">
+                    <input type="radio" name="path" id="other-path" value="other">
+                    <label for="other-path"> Other </label>
+                      
+                                 
+                    <input type="text" id="otherReasons" name="otherReasons" placeholder="Let us know.." >
+                </div>
+            </div>
+
+            <div id="successModal" class="modal">
+                <div class="modal-content">
+                    <p>Your feedback helps us serve you better.</p>
+                    <p>Thanks <span id="popupUserName"></span> for choosing "Treats by M".</p>
+                    <button id="closeModalBtn">Ok</button>
+                </div>
+            </div>
+            <button type="submit" id="submit-btn">Submit Feedback </button>
         
         </form>
     </div>
     <div id=""></div>
     <div id=""></div>
+    <script src="form001.js"></script>
 </body>
 </html>

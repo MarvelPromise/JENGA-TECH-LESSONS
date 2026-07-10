@@ -3,9 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Light/Dark Mode</title>
+    <style>
+        html{
+            font-size: 20px;
+        }
+        body{
+            background-color: azure;
+            color: #111;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-size: 1.5rem;
+
+        }
+        .dark{
+            background-color: #111;
+            color: rgb(9, 231, 231);
+        }
+        #LightDarkBtn{
+            padding: 5px;
+            font-size: inherit;
+            background-color:#111;
+            color: azure;
+            cursor: pointer;
+
+        }
+    </style>
 </head>
 <body>
-    
+    <h1>Light Dark Mode</h1>
+
+    <p id="info">Click the button below to change to dark mode</p>
+    <button id="LightDarkBtn">Change to Dark Mode</button>
+
+
+
+    <script src="r.js"></script>
 </body>
 </html>

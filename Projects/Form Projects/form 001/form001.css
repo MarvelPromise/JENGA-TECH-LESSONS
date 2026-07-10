@@ -1,0 +1,88 @@
+form{
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 2px dotted goldenrod;
+}
+label{
+    padding: 5px;
+    font-weight: bolder;
+    font-size: 25px;
+}
+input{
+    margin-bottom: 25px;
+    padding: 20px;
+}
+button{
+    padding: 16px;
+    display: block;
+    width: 250px;
+    margin: 0 auto ;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: black;
+    color: azure;
+}
+button:hover{
+    background-color:black;
+    color: aquamarine;
+    font-weight: bolder;
+    font-size: 25px;
+}
+#snack-query-catg{
+    padding: 20px;
+}
+#fdbck{
+    display: block;
+    margin:0 auto;
+}
+#otherReasons{
+    width: 600px;
+    /* margin: 0 auto; */
+    display:none;
+
+}
+.pathways{
+    margin-bottom: 50px;
+}
+#userExperienceCheck i {
+    font-size: 2rem;
+    cursor: pointer;
+    color: #ccc;
+    transition: color 0.2s;
+}
+#userExperienceCheck i.gold-star{
+    color: #ffc107;; 
+}
+
+.modal{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.modal-content{
+    background-color: #fff;
+    padding: 100px;
+    border-radius: 8px;
+    text-align: center;
+    max-width: 400px;
+    width: 80%;
+    font-size: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+#closeModalBtn{
+    margin-top:100px;
+    border-radius: 8px;
+    border: none;
+}
